@@ -1,0 +1,8 @@
+{
+  "name": "Paulista 808",
+  "description": "São Paulo techno, baile funk, and EDM beat studio with live Web Audio synthesis, Gemini lyric composition, and Lyria 3 track generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
